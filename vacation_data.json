@@ -41,13 +41,13 @@
             "done": false
         },
         {
-            "time": "01:00",
-            "activity": "수면",
+            "time": "23:00",
+            "activity": "게임",
             "done": false
         },
         {
-            "time": "23:00",
-            "activity": "게임",
+            "time": "01:00",
+            "activity": "수면",
             "done": false
         }
     ],
