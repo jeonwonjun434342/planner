@@ -82,7 +82,7 @@ st.markdown("""
 .stApp { background: #aaa; }
 .block-container { max-width: 700px; padding-top: 1.5rem; padding-bottom: 3rem; }
 .hero {
-    background: "#eee";
+    background: "#111";
     color: white; padding: 27px 30px; border-radius: 18px;
     margin-bottom: 22px; box-shadow: 0 8px 24px rgba(124,58,237,.16);
 }
@@ -99,8 +99,8 @@ div.stButton > button {
 [data-testid="stMetricValue"] { color: red; }
 </style>
 <div class="hero">
-  <h1>계획표</h1>
-  <p>PLANNER</p>
+  <h1>방학계획표</h1>
+  <p>방학동안PLANNER</p>
 </div>
 """, unsafe_allow_html=True)
 
