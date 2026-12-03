@@ -41,13 +41,8 @@
             "done": false
         },
         {
-            "time": "23:00",
+            "time": "23:00 ~ 24:00",
             "activity": "게임",
-            "done": false
-        },
-        {
-            "time": "01:00",
-            "activity": "수면",
             "done": false
         }
     ],
@@ -93,13 +88,8 @@
             "done": false
         },
         {
-            "time": "23:00",
+            "time": "23:00 ~ 24:00",
             "activity": "게임",
-            "done": false
-        },
-        {
-            "time": "1:00",
-            "activity": "수면",
             "done": false
         }
     ],
@@ -145,13 +135,8 @@
             "done": false
         },
         {
-            "time": "23:00",
+            "time": "23:00 ~ 24:00",
             "activity": "게임",
-            "done": false
-        },
-        {
-            "time": "1:00",
-            "activity": "수면",
             "done": false
         }
     ],
@@ -197,13 +182,8 @@
             "done": false
         },
         {
-            "time": "23:00",
+            "time": "23:00 ~ 24:00",
             "activity": "게임",
-            "done": false
-        },
-        {
-            "time": "1:00",
-            "activity": "수면",
             "done": false
         }
     ],
@@ -249,13 +229,8 @@
             "done": false
         },
         {
-            "time": "23:00",
+            "time": "23:00 ~ 24:00",
             "activity": "게임",
-            "done": false
-        },
-        {
-            "time": "1:00",
-            "activity": "수면",
             "done": false
         }
     ],
@@ -301,13 +276,8 @@
             "done": false
         },
         {
-            "time": "23:00",
+            "time": "23:00 ~ 24:00",
             "activity": "게임",
-            "done": false
-        },
-        {
-            "time": "1:00",
-            "activity": "수면",
             "done": false
         }
     ],
@@ -353,13 +323,8 @@
             "done": false
         },
         {
-            "time": "23:00",
+            "time": "23:00 ~ 24:00",
             "activity": "게임",
-            "done": false
-        },
-        {
-            "time": "1:00",
-            "activity": "수면",
             "done": false
         }
     ]
